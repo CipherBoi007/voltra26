@@ -38,7 +38,7 @@ export default function Illo({ name, className = "", style, alt = "", priority }
           <code>/illustrations/{meta.file}</code>
           <span>{meta.brief}</span>
         </div>
-      )}
+      )} 
     </div>
   );
 }
