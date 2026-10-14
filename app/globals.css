@@ -97,6 +97,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .illo-ph code { font-size: 12px; font-family: ui-monospace, monospace; background: #fff; padding: 2px 6px; border-radius: 3px; color: var(--ink); }
 .illo-ph span { font-size: 12.5px; color: var(--ink-2); max-width: 260px; line-height: 1.45; background: rgba(255,255,255,.85); padding: 2px 6px; border-radius: 3px; }
 
+.illo-skeleton { position: absolute; inset: 6%; border-radius: 18px; background: linear-gradient(100deg, var(--blush) 30%, #fff3f2 50%, var(--blush) 70%); background-size: 200% 100%; opacity: .55; animation: shimmer 1.4s ease-in-out infinite; }
+@keyframes shimmer { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+
 /* ───── sliding window split ───── */
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
 .split.wide-left { grid-template-columns: 1.1fr .9fr; }
