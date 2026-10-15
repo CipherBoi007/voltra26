@@ -35,7 +35,7 @@ export default function Home() {
               <div className="hero-copy">
                 <div className="kicker">{site.organizer} · {site.college}</div>
                 <h1 className="h1">A National Level<b>Technical Symposium</b></h1>
-                <p className="dates"><b>{keyInfo[0].long}</b> · Abstracts close <b>{keyInfo[2].long}</b></p>
+                <p className="dates"><b>{keyInfo[0].long}</b> · Abstracts close on <b>{keyInfo[2].long}</b></p>
                 <p className="lead">Present your research, show off your project, debug live circuits, pitch your startup — and win exciting cash prizes.</p>
                 <div className="hero-actions">
                   <RegisterButton large />
