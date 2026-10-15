@@ -49,6 +49,7 @@ export default function TeamSection() {
                 {people.map((p, i) => (
                   <Reveal key={p.name} className="tcard tcard-sm" delay={(i % 5) * 0.06}>
                     <h4>{p.name}</h4>
+                    <p>{p.year} Year · {p.dept}</p>
                   </Reveal>
                 ))}
               </div>
