@@ -33,24 +33,3 @@ Recraft.ai can export real **SVG** in a custom palette. For free stock, search S
 | 13 | `faq.svg` | 4:3 | Two students jumping and high-fiving |
 | 14 | `saec-logo.png` | 3:1 | **Official** Syed Ammal Engineering College logo (transparent PNG, from the college) |
 
-## Team photos (optional)
-Put square photos (at least 400×400 JPG) in **`public/team/`**. Until a photo exists, initials are shown.
-
-| Person | File |
-|---|---|
-| Dr. G. Mahendran | `g-mahendran.jpg` |
-| Dr. S. Murugeswari | `s-murugeswari.jpg` |
-| Mr. S. Praveen Samuel Washburn | `s-praveen-samuel-washburn.jpg` |
-| Mr. M. Mohamed Faizal | `m-mohamed-faizal.jpg` |
-| Ms. I. Shamili Devi | `i-shamili-devi.jpg` |
-| A. Ajith Kumar | `a-ajith-kumar.jpg` |
-| K. Rohith | `k-rohith.jpg` |
-| M. Abinaya Vishalini | `m-abinaya-vishalini.jpg` |
-| K. Atchaya Janani | `k-atchaya-janani.jpg` |
-| I. Jeeva | `i-jeeva.jpg` |
-| Nandhu S. Mahendran | `nandhu-s-mahendran.jpg` |
-| R. Varshini | `r-varshini.jpg` |
-| A. Mohamed | `a-mohamed.jpg` |
-| M. H. Rabinas | `m-h-rabinas.jpg` |
-
-For a Protothon-like look, use photos with plain backgrounds, or cut them out and place them on blush pink (#FDE3E1).

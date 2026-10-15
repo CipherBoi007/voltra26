@@ -2,28 +2,11 @@ import Link from "next/link";
 import SlideSplit from "@/components/SlideSplit";
 import BlockTitle from "@/components/BlockTitle";
 import Illo from "@/components/Illo";
-import Avatar from "@/components/Avatar";
 import Reveal from "@/components/Reveal";
 import RegisterButton from "@/components/RegisterButton";
+import TeamSection from "@/components/TeamSection";
 import { Bolt, Pulse, Spark } from "@/components/Doodles";
-import { contacts, conveners, events, facultyCoordinators, keyInfo, site, steps, studentCoordinators, tel } from "@/lib/data";
-
-function People({ title, accent, people, few }) {
-  return (
-    <div className="team-block">
-      <Reveal as="h3">{title} <span>{accent}</span></Reveal>
-      <div className={`people ${few ? "few" : ""}`}>
-        {people.map((p, i) => (
-          <Reveal key={p.name} className="person" delay={(i % 6) * 0.06}>
-            <Avatar name={p.name} />
-            <h4>{p.name}</h4>
-            <p>{p.role}</p>
-          </Reveal>
-        ))}
-      </div>
-    </div>
-  );
-}
+import { contacts, events, keyInfo, site, steps, tel } from "@/lib/data";
 
 export default function Home() {
   return (
@@ -111,18 +94,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── Team (judges grid) ── */}
-      <section className="section tight" id="team" style={{ scrollMarginTop: 80 }}>
-        <div className="container">
-          <Reveal className="sec-head">
-            <h2 className="h2">The Team</h2>
-            <p className="lead">The people making VOLTRA 26 happen.</p>
-          </Reveal>
-          <People title="Conveners" people={conveners} few />
-          <People title="Faculty" accent="Coordinators" people={facultyCoordinators} few />
-          <People title="Student" accent="Coordinators" people={studentCoordinators} />
-        </div>
-      </section>
+      <TeamSection />
 
       {/* ── Mark your calendar (what's going down) ── */}
       <section className="section">
