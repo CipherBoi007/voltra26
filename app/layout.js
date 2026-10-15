@@ -27,8 +27,8 @@ export const viewport = { themeColor: "#ffffff" };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body>
+    <html lang="en" suppressHydrationWarning>
+      <body suppressHydrationWarning>
         <a href="#main" className="skip-link">Skip to content</a>
         <SmoothScroll>
           <Navbar />

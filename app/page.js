@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import SlideSplit from "@/components/SlideSplit";
 import BlockTitle from "@/components/BlockTitle";
 import Illo from "@/components/Illo";
@@ -7,6 +8,7 @@ import RegisterButton from "@/components/RegisterButton";
 import TeamSection from "@/components/TeamSection";
 import { Bolt, Pulse, Spark } from "@/components/Doodles";
 import { contacts, events, keyInfo, site, steps, tel } from "@/lib/data";
+import campusPhoto from "@/public/images/saec-campus.jpg";
 
 export default function Home() {
   return (
@@ -161,13 +163,32 @@ export default function Home() {
       </section>
 
       {/* ── Organised by (powered by) ── */}
-      <section className="section tight">
+      <section className="section tight" id="organised-by">
         <div className="container">
-          <Reveal className="sec-head" style={{ marginBottom: 32 }}>
-            <h2 className="h2">Organised By</h2>
-            <p className="lead">{site.organizer}, {site.college}, {site.location}.</p>
-          </Reveal>
-          <Reveal><Illo name="collegeLogo" alt={`${site.college} logo`} style={{ maxWidth: 360, marginInline: "auto" }} /></Reveal>
+          <SlideSplit flipMobile
+            left={
+              <div className="copy">
+                <Illo name="collegeLogo" alt={`${site.college} logo`} style={{ width: 90, marginBottom: 14 }} />
+                <span className="org-kicker">Organised by</span>
+                <h2 className="h2" style={{ marginTop: 8 }}>{site.organizer}</h2>
+                <p className="lead" style={{ marginTop: 10 }}><b>{site.college}</b><br />{site.location}</p>
+                <p className="lead">Two departments, one stage: electronics and biomedical engineering come together to host VOLTRA 26.</p>
+              </div>
+            }
+            right={
+              <figure className="campus-card">
+                <Image
+                  src={campusPhoto}
+                  alt={`${site.college} main building, ${site.location}`}
+                  placeholder="blur"
+                  sizes="(max-width: 820px) 92vw, 540px"
+                  quality={85}
+                  style={{ width: "100%", height: "auto", display: "block" }}
+                />
+                <figcaption className="campus-tag">Venue · {site.location.split(",")[0]}</figcaption>
+              </figure>
+            }
+          />
         </div>
       </section>
     </>
