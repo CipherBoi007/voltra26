@@ -9,6 +9,7 @@ import TeamSection from "@/components/TeamSection";
 import { Bolt, Pulse, Spark } from "@/components/Doodles";
 import { contacts, events, keyInfo, site, steps, tel } from "@/lib/data";
 import campusPhoto from "@/public/images/saec-campus.jpg";
+import founderBadge from "@/public/images/founder-centenary.png";
 
 export default function Home() {
   return (
@@ -189,6 +190,25 @@ export default function Home() {
               </figure>
             }
           />
+        </div>
+      </section>
+      {/* ── Founder centenary tribute ── */}
+      <section className="section tight" aria-labelledby="tribute-title">
+        <div className="container">
+          <Reveal className="tribute-inner">
+            <Image
+              src={founderBadge}
+              alt="Dr. E.M. Abdullah, Founder of Syed Ammal Trust, 100 years 1927 to 2026"
+              placeholder="blur"
+              sizes="(max-width: 720px) 220px, 280px"
+              className="tribute-badge"
+            />
+            <div className="tribute-copy">
+              <span className="org-kicker">Centenary tribute · 1927 – 2026</span>
+              <h2 id="tribute-title" className="h2">Celebrating 100 years of Dr. E.M. Abdullah</h2>
+              <p className="lead">Founder of the Syed Ammal Trust. VOLTRA 26 is proud to be part of his centenary year.</p>
+            </div>
+          </Reveal>
         </div>
       </section>
     </>

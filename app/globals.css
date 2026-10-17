@@ -237,3 +237,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
 }
+
+.tribute-inner { display: flex; align-items: center; gap: clamp(28px, 5vw, 64px); padding: clamp(28px, 4vw, 44px); background: #fff; border: 2px solid var(--ink); box-shadow: 8px 8px 0 #c9a227; }
+.tribute-badge { width: clamp(200px, 24vw, 280px); height: auto; flex: none; }
+.tribute-copy .h2 { margin-top: 8px; }
+.org-kicker { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--red-deep); }
+@media (max-width: 720px) { .tribute-inner { flex-direction: column; text-align: center; } }
